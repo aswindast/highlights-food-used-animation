@@ -31,13 +31,16 @@
 
 
 
+
+.img0{ background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.65)), url("welcome.png"); }
+
 .img1{ background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.65)), url("biriyani.jpeg"); }
 .img2{ background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.65)), url("mandhi.jpeg"); }
 .img3{ background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.65)), url("shawayi.png"); }
 .img4{ background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.65)), url("friedchiken.jpeg"); }
 .img5{ background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.65)), url("drinks.png"); }
 
-.img1{
+.img0{
     opacity: 1;
     z-index: 1;
 }
@@ -91,6 +94,18 @@
   color: black ;
   border: 1px solid white ;
 }
+
+.slider:has(.img1:target,
+           .img2:target,
+           .img3:target,
+           .img4:target,
+           .img5:target)
+           .img0{
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+}
+
   
 
 
